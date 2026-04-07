@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Vya Starchyk
 
-<!--
-**vyastarchyk/vyastarchyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst** | SQL | Python | Power BI
 
-Here are some ideas to get you started:
+📍 California · Open to remote nationwide
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Tech Stack
+
+- **SQL:** PostgreSQL, MySQL (JOINs, window functions)
+- **Python:** Pandas, NumPy, SciPy (A/B testing, data cleaning)
+- **Visualization:** Power BI (DAX, dashboards)
+- **Excel:** Power Query, Pivot Tables
+
+---
+
+## 📂 Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| [A/B Testing Simulation](https://github.com/vyastarchyk/ab-testing-churn-analysis) | Python A/B test on customer churn – 30% reduction |
+| [SQL Campaign Analysis](https://github.com/vyastarchyk/sql-campaign-analysis) | MySQL campaign analysis – 83% regional conversion |
+| [Power BI Sales Dashboard](https://github.com/vyastarchyk/powerbi-sales-dashboard) | Executive dashboard with DAX measures |
+
+---
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vyastarchyk)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/vyastarchyk)
+
+*Open to entry-level Data Analyst opportunities – remote nationwide.*
