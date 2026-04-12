@@ -22,7 +22,7 @@
 | [A/B Testing Simulation](https://github.com/vyastarchyk/ab-testing-churn-analysis) | Python A/B test on customer churn – 30% reduction |
 | [SQL Campaign Analysis](https://github.com/vyastarchyk/sql-campaign-analysis) | MySQL campaign analysis – 83% regional conversion |
 | [Power BI Sales Dashboard](https://github.com/vyastarchyk/powerbi-sales-dashboard) | Executive dashboard with DAX measures |
-| [gcp-dbt-pipeline](https://github.com/your-username/gcp-dbt-pipeline) | Automated ELT pipeline with BigQuery, dbt, and CI/CD |
+| [gcp-dbt-pipeline](https://github.com/your-username/gcp-dbt-pipeline) |Cloud-native dbt pipeline with CI/CD and automated data quality testing. |
 ---
 
 ## 📫 Connect
