@@ -8,16 +8,11 @@
 
 ## 🔧 Tech Stack
 
-- **SQL:** PostgreSQL, MySQL (JOINs, window functions)
-- **Python:** Pandas, NumPy, SciPy (A/B testing, data cleaning)
-- **Visualization:** Power BI (DAX, dashboards)
-- **Excel:** Power Query, Pivot Tables
-
 ![SQL](https://img.shields.io/badge/SQL-CC0000?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Google BigQuery](https://img.shields.io/badge/Google_BigQuery-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Google BigQuery](https://img.shields.io/badge/Google_BigQuery-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=google-looker&logoColor=white)
 ---
@@ -26,10 +21,11 @@
 
 | Project | Description |
 |---------|-------------|
+| [gcp-dbt-pipeline](https://github.com/your-username/gcp-dbt-pipeline) |Cloud-native dbt pipeline with CI/CD and automated data quality testing. |
 | [A/B Testing Simulation](https://github.com/vyastarchyk/ab-testing-churn-analysis) | Python A/B test on customer churn – 30% reduction |
 | [SQL Campaign Analysis](https://github.com/vyastarchyk/sql-campaign-analysis) | MySQL campaign analysis – 83% regional conversion |
 | [Power BI Sales Dashboard](https://github.com/vyastarchyk/powerbi-sales-dashboard) | Executive dashboard with DAX measures |
-| [gcp-dbt-pipeline](https://github.com/your-username/gcp-dbt-pipeline) |Cloud-native dbt pipeline with CI/CD and automated data quality testing. |
+
 ---
 
 ## 📫 Connect
