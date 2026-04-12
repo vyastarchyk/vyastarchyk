@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Vya Starchyk
 
-**Data Analyst** | SQL | Python | Power BI
+**Data Analyst** | SQL · Python · dbt · BigQuery · Power BI |
 
 📍 California · Open to remote nationwide
 
